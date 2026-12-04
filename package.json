@@ -1,0 +1,7 @@
+{
+  "name": "ce-spike-template",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": { "next": "16.5.0", "react": "19.2.0", "react-dom": "19.2.0", "@vercel/blob": "2.9.0" },
+  "devDependencies": { "typescript": "5.9.3", "@types/node": "24.10.0", "@types/react": "19.2.2" }
+}
